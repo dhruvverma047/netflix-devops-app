@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Dhruv Resume</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.profile-box{
+display:grid;
+grid-template-columns:300px 1fr;
+gap:30px;
+margin-top:30px;
+}
+
+.left-box{
+background:#16161f;
+padding:35px;
+border-radius:18px;
+text-align:center;
+border:1px solid #2a2a2a;
+}
+
+.avatar-big{
+width:160px;
+height:160px;
+margin:auto;
+border-radius:50%;
+background:#e50914;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:56px;
+font-weight:bold;
+}
+
+.right-box{
+background:#16161f;
+padding:35px;
+border-radius:18px;
+border:1px solid #2a2a2a;
+}
+
+.resume-section{
+margin-top:30px;
+}
+
+.resume-card{
+background:#1d1d26;
+padding:24px;
+border-radius:14px;
+margin-top:15px;
+}
+
+@media(max-width:900px){
+.profile-box{
+grid-template-columns:1fr;
+}
+}
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">DEVOPSFLIX</div>
+<div class="menu">
+<a href="index.html">Home</a>
+<a href="project.html">Project</a>
+<a href="resume.html">Resume</a>
+</div>
+</nav>
+
+<section class="section">
+
+<h1 style="font-size:58px;">Dhruv Verma</h1>
+<p style="font-size:22px;color:#bbb;margin-top:10px;">
+Cloud & DevOps Engineer
+</p>
+
+<div class="profile-box">
+
+<div class="left-box">
+<div class="avatar-big">DV</div>
+<h2 style="margin-top:20px;">Dhruv Verma</h2>
+<p style="margin-top:12px;color:#bbb;">New Delhi, India</p>
+<p style="margin-top:8px;color:#bbb;">Cloud • DevOps • AWS</p>
+</div>
+
+<div class="right-box">
+<h2>About Me</h2>
+<p style="margin-top:20px;line-height:1.9;color:#ddd;">
+Aspiring Cloud & DevOps Engineer with hands-on experience in AWS Cloud,
+Linux Administration, CI/CD automation, Docker containerization and
+Kubernetes orchestration.
+
+I transitioned from Mechanical Engineering into Cloud & DevOps by
+building production-style infrastructure projects focused on automation,
+scalability and modern deployment practices.
+</p>
+</div>
+
+</div>
+
+<div class="resume-section">
+<h2>Education</h2>
+
+<div class="resume-card">
+B.Tech Mechanical Engineering
+<br><br>
+Graduated with strong technical interest in Cloud Computing,
+DevOps and Cyber Security.
+</div>
+</div>
+
+<div class="resume-section">
+<h2>Technical Skills</h2>
+
+<div class="resume-card">
+AWS (EC2, S3, IAM, VPC, CloudWatch)
+</div>
+
+<div class="resume-card">
+DevOps Tools (Git, Jenkins, Docker, Kubernetes, Terraform, Ansible)
+</div>
+
+<div class="resume-card">
+Linux / Shell Scripting / Networking / Security Fundamentals
+</div>
+</div>
+
+<div class="resume-section">
+<h2>Projects</h2>
+
+<div class="resume-card">
+<b>DEVOPSFLIX CI/CD Pipeline</b>
+<br><br>
+Built complete production pipeline using GitHub, Jenkins Master-Slave,
+SonarQube, Docker, Kubernetes and ArgoCD on AWS EC2.
+</div>
+</div>
+
+<div class="resume-section">
+<h2>Contact</h2>
+
+<div class="resume-card">
+Email: Dhruvverma047@gmail.com
+<br><br>
+LinkedIn: dhruv-verma-ag47
+<br><br>
+GitHub: dhruvverma047
+</div>
+</div>
+
+</section>
+
+<footer>
+Built by Dhruv Verma • Resume Page
+</footer>
+
+</body>
+</html>
